@@ -17,16 +17,6 @@
   <img src="public/screenshots/home.png" alt="ESTORA Homepage" width="100%" />
 </p>
 
----
-
-## Screenshots
-
-### Home
-
-<p align="center">
-  <img src="public/screenshots/home.png" alt="ESTORA Home Page" width="100%" />
-</p>
-
 ### Property Listings
 
 <p align="center">
